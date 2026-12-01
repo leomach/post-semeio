@@ -1421,6 +1421,12 @@
       "fonte": "UMP - Confederação Nacional de Mocidade Presbiteriana (Blog)",
       "titulo": "BOLETIM XX CONGRESSO NACIONAL",
       "processado_em": "2026-11-24T01:27:25.398757+00:00"
+    },
+    "deb0afd1601dfcfcf7c9ea6d1100729840a4c0d0152eee1e978cb0be8cc50ad1": {
+      "url": "https://gruponovacont.com.br/tributacao-de-dividendos-o-que-muda-na-declaracao-do-socio/",
+      "fonte": "Grupo Nova Cont - Blog (Terceiro Setor e Contabilidade)",
+      "titulo": "Tributação de Dividendos: Mudanças para Médicos PJ 2026",
+      "processado_em": "2026-12-01T01:36:57.196596+00:00"
     }
   },
   "historico_posts": [
@@ -1535,6 +1541,13 @@
       "palavra_chave": "tesouraria da SAF",
       "titulo": "Como organizar a tesouraria da SAF com simplicidade e ordem",
       "publicado_em": "2026-11-24T01:31:26.237635+00:00"
+    },
+    {
+      "eixo": "fiscal-tributario",
+      "angulo": "declaração",
+      "palavra_chave": "ajuste do Imposto de Renda",
+      "titulo": "Ajuste do Imposto de Renda: como organizar os documentos da igreja",
+      "publicado_em": "2026-12-01T01:37:35.549409+00:00"
     }
   ]
 }
