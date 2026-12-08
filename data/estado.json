@@ -1427,6 +1427,30 @@
       "fonte": "Grupo Nova Cont - Blog (Terceiro Setor e Contabilidade)",
       "titulo": "Tributação de Dividendos: Mudanças para Médicos PJ 2026",
       "processado_em": "2026-12-01T01:36:57.196596+00:00"
+    },
+    "ec6e3885e89a8bea773555ab7e2c72a0dd60db54b935ef02bc8299d15c5133c5": {
+      "url": "https://www.uph.org.br/blog/1945/federaaao-de-homens-do-presbitario-centro-de-pernambuco-realiza-63a-congresso",
+      "fonte": "UPH - Confederação Nacional de Homens Presbiterianos (Blog)",
+      "titulo": "Federação de Homens do Presbitério Centro de Pernambuco realiza 63º Congresso",
+      "processado_em": "2026-12-08T01:43:09.520662+00:00"
+    },
+    "e238143bf4dd2c0673759debe8e57eee1f1b01835dbe996f82dd0f96ec20f01b": {
+      "url": "https://www.uph.org.br/blog/1948/caminhada-une-atividade-fasica-e-evangelizaaao-em-fortaleza",
+      "fonte": "UPH - Confederação Nacional de Homens Presbiterianos (Blog)",
+      "titulo": "Caminhada une atividade física e evangelização em Fortaleza",
+      "processado_em": "2026-12-08T01:43:09.520695+00:00"
+    },
+    "e7404334de85b6e6e9248418ff73cffae72fe37ee327948a3900a2170a59b56b": {
+      "url": "https://www.uph.org.br/blog/1947/nota-de-pesar-diacono-ferreirinha",
+      "fonte": "UPH - Confederação Nacional de Homens Presbiterianos (Blog)",
+      "titulo": "Nota de Pesar - Diácono Ferreirinha",
+      "processado_em": "2026-12-08T01:43:09.520710+00:00"
+    },
+    "5ad20ad7d7257a56f85418fa16955a4e07ffc4c6ec6ea7265061f509dc74b425": {
+      "url": "https://www.uph.org.br/blog/1943/sinodal-agreste-sul-inicia-preparativos-para-o-congresso-2027",
+      "fonte": "UPH - Confederação Nacional de Homens Presbiterianos (Blog)",
+      "titulo": "Sinodal Agreste Sul inicia preparativos para o Congresso 2027",
+      "processado_em": "2026-12-08T01:43:09.520721+00:00"
     }
   },
   "historico_posts": [
@@ -1548,6 +1572,13 @@
       "palavra_chave": "ajuste do Imposto de Renda",
       "titulo": "Ajuste do Imposto de Renda: como organizar os documentos da igreja",
       "publicado_em": "2026-12-01T01:37:35.549409+00:00"
+    },
+    {
+      "eixo": "governo-presbiteriano",
+      "angulo": "presbítero",
+      "palavra_chave": "papel do presbítero na igreja",
+      "titulo": "O papel do presbítero na igreja: liderança, concílios e sociedades internas",
+      "publicado_em": "2026-12-08T01:44:56.018875+00:00"
     }
   ]
 }
