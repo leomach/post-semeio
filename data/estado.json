@@ -1505,6 +1505,54 @@
       "fonte": "Grupo Nova Cont - Blog (Terceiro Setor e Contabilidade)",
       "titulo": "Orçamento Empresarial 2027: Planeje Suas Finanças",
       "processado_em": "2026-12-21T20:58:56.681413+00:00"
+    },
+    "bde439fe8386f604357baa3dbdc3f7e5cbbb6e70dbf1f63ad2422c28d22a5537": {
+      "url": "https://ictuscontabilidade.com.br/como-abrir-uma-igreja-presbiteriana/",
+      "fonte": "ICTUS Contabilidade - Blog",
+      "titulo": "Como abrir uma igreja Presbiteriana?",
+      "processado_em": "2026-12-28T22:12:37.825829+00:00"
+    },
+    "81f78af6e8407be279ffcb22546c899ff86b186336b1563520c3ad870d9708d0": {
+      "url": "https://alvescontabilidade.com.br/2026/12/28/guia-completo-para-regularizacao-de-igrejas-no-rio-de-janeiro-rj-documentacao-obrigacoes-acessorias-e-planejamento-financeiro-edicao-28-12-2026-07-17-25/",
+      "fonte": "Alves Contabilidade - Centros Religiosos",
+      "titulo": "Guia Completo para Regularizacao de Igrejas no Rio de Janeiro RJ — documentação, obrigações acessórias e planejamento financeiro",
+      "processado_em": "2026-12-28T22:13:51.697526+00:00"
+    },
+    "552601b1a1e4f6df3f461603c16ebc49db7afbf2840fc1a13db331d999916ba2": {
+      "url": "https://alvescontabilidade.com.br/2026/12/27/contabilidade-para-igrejas-em-campinas-sp-guia-completo-e-especializado-para-entidades-religiosas/",
+      "fonte": "Alves Contabilidade - Centros Religiosos",
+      "titulo": "Contabilidade para Igrejas em Campinas SP: Guia Completo e Especializado para Entidades Religiosas Alves Contabilidade Igrejas e Centros Religiosos",
+      "processado_em": "2026-12-28T22:13:51.697559+00:00"
+    },
+    "de3c1d935fec53e0e68a4cae505e2f08dc6cb5c132bc77b52a0d8d012aac49a9": {
+      "url": "https://alvescontabilidade.com.br/2026/12/28/planejamento-tributario-em-porto-alegre-rs-reduza-impostos-com-seguranca-rotinas-contabeis-transparencia-e-seguranca-administrativa-edicao-28-12-2026-17-02-01/",
+      "fonte": "Alves Contabilidade - Centros Religiosos",
+      "titulo": "Planejamento Tributario em Porto Alegre RS: Reduza Impostos com Seguranca — rotinas contábeis, transparência e segurança administrativa",
+      "processado_em": "2026-12-28T22:13:51.697575+00:00"
+    },
+    "dddfc16b6f564805870175cbd6756c97ee0a6c23613530f31f1f84d92b627dcf": {
+      "url": "https://alvescontabilidade.com.br/2026/12/28/contabilidade-para-ongs-em-curitiba-pr-especialistas-no-terceiro-setor-regularidade-institucional-e-organizacao-financeira-edicao-28-12-2026-13-51-57/",
+      "fonte": "Alves Contabilidade - Centros Religiosos",
+      "titulo": "Contabilidade para ONGs em Curitiba PR: Especialistas no Terceiro Setor — regularidade institucional e organização financeira",
+      "processado_em": "2026-12-28T22:13:51.697590+00:00"
+    },
+    "83f2268301d8385cc95b68b70ff4899fc1dc3a8b16a4c9b70b9a7747f9416e58": {
+      "url": "https://alvescontabilidade.com.br/2026/12/28/guia-completo-para-abertura-de-associacoes-em-belo-horizonte-mg-rotinas-contabeis-transparencia-e-seguranca-administrativa-edicao-28-12-2026-10-46-52/",
+      "fonte": "Alves Contabilidade - Centros Religiosos",
+      "titulo": "Guia Completo para Abertura de Associacoes em Belo Horizonte MG — rotinas contábeis, transparência e segurança administrativa",
+      "processado_em": "2026-12-28T22:13:51.697604+00:00"
+    },
+    "9e33c58b88bd3ae418212808c56c2c65aa24e710c13f1dd2d905e5770c67e075": {
+      "url": "https://alvescontabilidade.com.br/2026/12/19/registro-de-terreiros-no-brasil-7/",
+      "fonte": "Alves Contabilidade - Centros Religiosos",
+      "titulo": "Registro de Terreiros no Brasil: Guia Completo para Legalização e CNPJ Alves Contabilidade Igrejas e Centros Religiosos",
+      "processado_em": "2026-12-28T22:13:51.697617+00:00"
+    },
+    "bb06ede8e5350b6fe7747319f3f3be5fdd6dd8fecb74e50bd6cadb126bf0a391": {
+      "url": "https://alvescontabilidade.com.br/2026/12/14/formalizacao-de-centros-de-umbanda-no-brasil-3/",
+      "fonte": "Alves Contabilidade - Centros Religiosos",
+      "titulo": "Como Registrar Terreiro: Guia Completo para Obter CNPJ e Estatuto Alves Contabilidade Igrejas e Centros Religiosos",
+      "processado_em": "2026-12-28T22:13:51.697635+00:00"
     }
   },
   "historico_posts": [
@@ -1647,6 +1695,13 @@
       "palavra_chave": "orçamento anual da igreja",
       "titulo": "Como planejar o orçamento anual da igreja com clareza",
       "publicado_em": "2026-12-21T20:59:39.098189+00:00"
+    },
+    {
+      "eixo": "fiscal-tributario",
+      "angulo": "imunidade tributária",
+      "palavra_chave": "imunidade tributária da igreja",
+      "titulo": "Como funciona a imunidade tributária da igreja e os cuidados na tesouraria",
+      "publicado_em": "2026-12-28T22:14:56.146645+00:00"
     }
   ]
 }
